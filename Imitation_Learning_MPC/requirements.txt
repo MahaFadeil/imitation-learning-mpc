@@ -1,0 +1,7 @@
+numpy
+pandas
+matplotlib
+cvxpy
+torch
+scikit-learn
+random
